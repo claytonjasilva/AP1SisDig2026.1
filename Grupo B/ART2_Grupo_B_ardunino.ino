@@ -1,7 +1,7 @@
 // Grupo B:
 // 202208385001 João Marcio Prado Silva TA
 // 202301165784 Guilherme Maranhão TA
-// -- Gabriel Lacerda TA
+// 202203250001 Gabriel Lacerda TA
 // -- Victor Coutinho NT
 // ULA com 1 display só em hexadecimal
 
